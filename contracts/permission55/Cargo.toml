@@ -1,0 +1,18 @@
+[package]
+name = "permission55"
+version = "0.1.0"
+edition = "2021"
+license = "MPL-2.0"
+repository = "https://github.com/tokenforge/permission55-stellar"
+description = "Role-based access control for Soroban, with every role held as a non-transferable token balance."
+publish = false
+
+[lib]
+crate-type = ["lib", "cdylib"]
+doctest = false
+
+[dependencies]
+soroban-sdk = { workspace = true }
+
+[dev-dependencies]
+soroban-sdk = { workspace = true, features = ["testutils"] }

@@ -1,0 +1,6 @@
+# Pinned so the contract can be rebuilt byte for byte. The same source compiled
+# by a different rustc produces different wasm.
+
+[toolchain]
+channel = "1.97.1"
+targets = ["wasm32v1-none"]
