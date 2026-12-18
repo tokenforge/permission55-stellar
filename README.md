@@ -164,6 +164,19 @@ stellar contract invoke --id $P55 --source <MINTER> --network testnet -- \
   mint --minter <MINTER_ADDRESS> --to <ACCOUNT> --id 1007
 ```
 
+## Audit
+
+Permission55 was in scope of a security assessment of tokenforge's Waterfall
+Distribution contracts by Veridise (24 August – 10 September 2026):
+[report](https://veridise.com/audits-archive/company/tokenforge/waterfall-distribution-2026-09-10/).
+
+The assessment reviewed an earlier revision of this code in tokenforge's
+internal repository (commit `809af83`). One finding concerned Permission55:
+V-TWFD-VUL-014 (low severity), one-step administrator rotation. It is fixed
+here by the two-step transfer (`propose_admin`, `accept_admin`,
+`cancel_admin_transfer`). The report identifies the reviewed code by commit,
+not by wasm hash.
+
 ## Contributing and security
 
 Issues and pull requests are welcome. Please report vulnerabilities privately, as
